@@ -1,0 +1,91 @@
+:root {
+    --bg: #e0e5ec;
+    --shadow-light: #ffffff;
+    --shadow-dark: #a3b1c6;
+    --accent: #6d5dfc;
+    --text: #444;
+}
+
+[data-theme="dark"] {
+    --bg: #1d2123;
+    --shadow-light: #262a2d;
+    --shadow-dark: #141719;
+    --text: #eee;
+}
+
+body {
+    background-color: var(--bg);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.4s ease;
+}
+
+.calc-wrapper {
+    background: var(--bg);
+    padding: 30px;
+    border-radius: 40px;
+    box-shadow: 20px 20px 60px var(--shadow-dark), 
+               -20px -20px 60px var(--shadow-light);
+    width: 340px;
+}
+
+.display-container {
+    background: var(--bg);
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: inset 6px 6px 12px var(--shadow-dark), 
+                inset -6px -6px 12px var(--shadow-light);
+    text-align: right;
+}
+
+#mainDisplay {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-size: 2rem;
+    color: var(--text);
+    text-align: right;
+    outline: none;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 6px 6px 12px var(--shadow-dark), 
+                -6px -6px 12px var(--shadow-light);
+    transition: 0.2s active;
+}
+
+/* 3D Click Effect */
+.btn:active {
+    box-shadow: inset 4px 4px 8px var(--shadow-dark), 
+                inset -4px -4px 8px var(--shadow-light);
+    transform: scale(0.98);
+}
+
+.btn-op { color: var(--accent); }
+.btn-eq {
+    background: var(--accent);
+    color: white;
+    grid-row: span 2;
+    height: 138px;
+    border-radius: 30px;
+}
+.btn-zero { grid-column: span 2; width: 138px; border-radius: 30px; }

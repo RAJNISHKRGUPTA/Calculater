@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Pro-Calc | High Precision</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+    <div class="glass-background"></div>
+    
+    <div class="calc-wrapper">
+        <header class="calc-header">
+            <span>Precision v2.0</span>
+            <button id="themeToggle" class="icon-btn">🌓</button>
+        </header>
+
+        <div class="display-container">
+            <div id="prevAction" class="prev-action"></div>
+            <input type="text" id="mainDisplay" readonly placeholder="0">
+        </div>
+
+        <div class="keypad">
+            <button class="btn btn-util" data-type="clear">AC</button>
+            <button class="btn btn-util" data-type="delete">DEL</button>
+            <button class="btn btn-op" data-val="/">÷</button>
+            <button class="btn btn-op" data-val="*">×</button>
+
+            <button class="btn" data-val="7">7</button>
+            <button class="btn" data-val="8">8</button>
+            <button class="btn" data-val="9">9</button>
+            <button class="btn btn-op" data-val="-">-</button>
+
+            <button class="btn" data-val="4">4</button>
+            <button class="btn" data-val="5">5</button>
+            <button class="btn" data-val="6">6</button>
+            <button class="btn btn-op" data-val="+">+</button>
+
+            <button class="btn" data-val="1">1</button>
+            <button class="btn" data-val="2">2</button>
+            <button class="btn" data-val="3">3</button>
+            <button class="btn btn-eq" id="equalsBtn">=</button>
+
+            <button class="btn btn-zero" data-val="0">0</button>
+            <button class="btn" data-val=".">.</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
